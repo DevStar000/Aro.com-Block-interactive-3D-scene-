@@ -1,0 +1,25 @@
+{
+  "brickMaterial": {
+    "color": "#196efb",
+    "metalness": 1,
+    "roughness": 0.1,
+    "clearcoat": 0.02,
+    "clearcoatRoughness": 0.02,
+    "envMapIntensity": 1.8
+  },
+  "lights": {
+    "ambientIntensity": 0.05
+  },
+  "environment": {
+    "hdrUrl": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_09_1k.hdr",
+    "intensityMin": 0.2,
+    "intensityMax": 1.2,
+    "intensitySpeed": 1,
+    "rotationSpeed": 1000,
+    "rotationY": -45
+  },
+  "brickRotation": {
+    "speed": 0.005,
+    "radius": 2.0
+  }
+}
